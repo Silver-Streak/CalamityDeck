@@ -3,7 +3,7 @@
 --- MOD_ID: CalamityCrew
 --- MOD_AUTHOR: [Silver-Streak]
 --- MOD_DESCRIPTION: Change all of the face and ace cards to The Calamity Crew themed cards
---- VERSION: 1.0
+--- VERSION: 2.0
 
 ----------------------------------------------
 ------------MOD CODE -------------------------
